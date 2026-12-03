@@ -1,5 +1,4 @@
-Copyright (c) 2026, Andrew Pennebaker
-All rights reserved.
+Copyright (c) 2026, Andrew Pennebaker. All rights reserved.
 
 Creative Commons Legal Code
 
